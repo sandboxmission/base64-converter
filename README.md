@@ -3,10 +3,13 @@
 A user-friendly tool for converting files to Base64 with integrated Zlib compression.
 
 Main Interface
-screenshots/main-interface.png
+
+![Main Interface](screenshots/main-interface.png)
 
 Encoding Process
-screenshots/encode-process.png
+
+![Encoding Interface](screenshots/encode-process.png)
+
 
 ## ✨ Features
 
@@ -94,4 +97,5 @@ base64-file-converter/
 Simply create an [Issue](../../issues) or [Pull Request](../../pulls)!
 
 ---
+
 ⭐ **Like this tool? Give it a star!**
